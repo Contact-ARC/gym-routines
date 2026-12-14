@@ -24,6 +24,11 @@
       "month": "2026-11",
       "file": "routines/2026-11.json",
       "effectiveFrom": "2026-11-10"
+    },
+    {
+      "month": "2026-12",
+      "file": "routines/2026-12.json",
+      "effectiveFrom": "2026-12-14"
     }
   ]
 }

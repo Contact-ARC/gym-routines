@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "month": "2026-12",
+  "effectiveFrom": "2026-12-14",
+  "title": "December — Full body, shorter supersets",
+  "description": "Same three full-body strength days and optional conditioning day as November, with fresh accessories. The two heavy lifts stay at 3 sets; every superset is now 2 rounds. Every day ends with 15–20 min of walking, bike or SkiErg. Rotate A → B → C, and add D on 4-day weeks (between C and A).",
+  "whatsNew": [
+    "Supersets are now 2 rounds instead of 3. The two heavy lifts each day stay at 3×4–6.",
+    "New accessories: cable lateral raise, cable curl, overhead triceps extension, reverse lunge, and rows swapped between days.",
+    "Finishers go up to 15–20 min. The app suggests a bit longer each time until you reach 20.",
+    "This week is lighter: leave 3 reps in the tank while you find your weights. It stands in for the deload.",
+    "Day D is 3 rounds now, and ends on the SkiErg.",
+    "New challenge: 4 hours of cardio in December."
+  ],
+  "rir": 2,
+  "datePlan": [
+    {
+      "from": "2026-12-14",
+      "to": "2026-12-20",
+      "rir": 3,
+      "focus": "Lighter week: find your working weights with 3 reps left in the tank.",
+      "es": { "focus": "Semana más ligera: encuentra tus pesos de trabajo dejando 3 repeticiones en reserva." }
+    },
+    {
+      "from": "2026-12-21",
+      "to": "2026-12-27",
+      "rir": 2,
+      "focus": "Add weight wherever every set hit the top of the range. Missed a day for the holidays? Just do the next one.",
+      "es": { "focus": "Sube peso donde todas las series llegaron al tope del rango. ¿Te saltaste un día por las fiestas? Haz el siguiente sin más." }
+    },
+    {
+      "from": "2026-12-28",
+      "to": "2027-01-03",
+      "rir": 1,
+      "focus": "Heaviest week. Push the main lifts, but never grind a barbell rep.",
+      "es": { "focus": "La semana más dura. Aprieta en los básicos, pero nunca saques una repetición con la barra a la desesperada." }
+    }
+  ],
+  "days": [
+    {
+      "id": "A",
+      "name": "Day A — Squat & Bench",
+      "estMinutes": 60,
+      "notes": "Warm up 5 min on the rower or bike first. Finish with the incline walk.",
+      "items": [
+        {
+          "exerciseId": "barbell-back-squat",
+          "sets": 3,
+          "repRange": [4, 6],
+          "restSec": 180,
+          "notes": "Safety arms just below your bottom position.",
+          "es": { "notes": "Barras de seguridad justo por debajo de tu posición más baja." },
+          "beginner": {
+            "exerciseId": "goblet-squat",
+            "repRange": [8, 12],
+            "restSec": 120,
+            "notes": "Learn the squat pattern first; the barbell comes later.",
+            "es": { "notes": "Aprende primero el patrón de sentadilla; la barra llegará después." }
+          }
+        },
+        {
+          "exerciseId": "barbell-bench-press",
+          "sets": 3,
+          "repRange": [4, 6],
+          "restSec": 150,
+          "warmup": true,
+          "notes": "Safety arms just below chest height.",
+          "es": { "notes": "Barras de seguridad justo por debajo de la altura del pecho." },
+          "beginner": {
+            "exerciseId": "db-bench-press",
+            "repRange": [8, 12],
+            "restSec": 120,
+            "notes": "Dumbbells are easier to learn and safe without a spotter.",
+            "es": { "notes": "Las mancuernas son más fáciles de aprender y seguras sin compañero que te ayude." }
+          }
+        },
+        { "exerciseId": "one-arm-db-row", "sets": 2, "repRange": [6, 10], "restSec": 90, "group": "S1" },
+        { "exerciseId": "cable-lateral-raise", "sets": 2, "repRange": [10, 15], "restSec": 90, "group": "S1" },
+        { "exerciseId": "cable-curl", "sets": 2, "repRange": [8, 12], "restSec": 60, "group": "S2" },
+        { "exerciseId": "overhead-cable-triceps-extension", "sets": 2, "repRange": [10, 12], "restSec": 60, "group": "S2" },
+        {
+          "exerciseId": "incline-treadmill-walk",
+          "sets": 1,
+          "durationSec": [900, 1200],
+          "restSec": 0,
+          "notes": "10–12% incline, 5–6 km/h, hands off the rails.",
+          "es": { "notes": "Inclinación del 10–12 %, 5–6 km/h, sin agarrarte." }
+        }
+      ],
+      "es": { "name": "Día A — Sentadilla y press de banca", "notes": "Calienta 5 min en el remo o la bici antes de empezar. Termina caminando en cinta inclinada." }
+    },
+    {
+      "id": "B",
+      "name": "Day B — Deadlift & Press",
+      "estMinutes": 60,
+      "notes": "Warm up 5 min on the rower or bike first. Finish on the bike.",
+      "items": [
+        {
+          "exerciseId": "barbell-deadlift",
+          "sets": 3,
+          "repRange": [4, 6],
+          "restSec": 180,
+          "notes": "Reset on the floor every rep. Stop when your back position changes, even if reps are left.",
+          "es": { "notes": "Apoya y recoloca en el suelo en cada repetición. Para si cambia la posición de la espalda, aunque te queden repeticiones." },
+          "beginner": {
+            "exerciseId": "db-rdl",
+            "repRange": [8, 12],
+            "restSec": 120,
+            "notes": "Learn the hip hinge with dumbbells first.",
+            "es": { "notes": "Aprende primero la bisagra de cadera con mancuernas." }
+          }
+        },
+        {
+          "exerciseId": "barbell-overhead-press",
+          "sets": 3,
+          "repRange": [4, 6],
+          "restSec": 150,
+          "warmup": true,
+          "notes": "Press from the rack with the safeties at upper-chest height.",
+          "es": { "notes": "Saca la barra del rack con las barras de seguridad a la altura de la parte alta del pecho." },
+          "beginner": { "exerciseId": "seated-db-shoulder-press", "repRange": [8, 12], "restSec": 120 }
+        },
+        {
+          "exerciseId": "cable-lat-pulldown",
+          "sets": 2,
+          "repRange": [6, 10],
+          "restSec": 90,
+          "group": "S1",
+          "notes": "Once you get 6 clean pull-ups, swap to Pull-up.",
+          "es": { "notes": "Cuando saques 6 dominadas limpias, cámbialo por dominadas." }
+        },
+        { "exerciseId": "db-reverse-lunge", "sets": 2, "repRange": [6, 10], "restSec": 90, "group": "S1" },
+        { "exerciseId": "cable-face-pull", "sets": 2, "repRange": [12, 15], "restSec": 60, "group": "S2" },
+        { "exerciseId": "smith-calf-raise", "sets": 2, "repRange": [8, 12], "restSec": 60, "group": "S2" },
+        {
+          "exerciseId": "stationary-bike",
+          "sets": 1,
+          "durationSec": [900, 1200],
+          "restSec": 0,
+          "notes": "A steady, hard pace you could still talk through.",
+          "es": { "notes": "Un ritmo constante y exigente con el que aún podrías hablar." }
+        }
+      ],
+      "es": { "name": "Día B — Peso muerto y press militar", "notes": "Calienta 5 min en el remo o la bici antes de empezar. Termina en la bici." }
+    },
+    {
+      "id": "C",
+      "name": "Day C — Leg press & RDL",
+      "estMinutes": 55,
+      "notes": "Warm up 5 min on the rower or bike first. Finish with the incline walk.",
+      "items": [
+        {
+          "exerciseId": "leg-press",
+          "sets": 3,
+          "repRange": [6, 10],
+          "restSec": 150,
+          "notes": "The safest lift to push close to failure. Log only the plates you add, not the sled.",
+          "es": { "notes": "El ejercicio más seguro para apretar cerca del fallo. Apunta solo los discos que añades, no el carro." }
+        },
+        {
+          "exerciseId": "barbell-rdl",
+          "sets": 3,
+          "repRange": [6, 8],
+          "restSec": 150,
+          "warmup": true,
+          "notes": "Bar close to your legs, stop when your hips stop moving back.",
+          "es": { "notes": "Barra pegada a las piernas; para cuando la cadera deje de ir hacia atrás." },
+          "beginner": { "exerciseId": "db-rdl", "repRange": [8, 12], "restSec": 120 }
+        },
+        { "exerciseId": "incline-db-press", "sets": 2, "repRange": [6, 10], "restSec": 90, "group": "S1" },
+        { "exerciseId": "chest-supported-db-row", "sets": 2, "repRange": [6, 10], "restSec": 90, "group": "S1" },
+        { "exerciseId": "ez-bar-skullcrusher", "sets": 2, "repRange": [8, 12], "restSec": 60, "group": "S2", "beginner": { "exerciseId": "cable-rope-pushdown", "repRange": [10, 15] } },
+        { "exerciseId": "db-hammer-curl", "sets": 2, "repRange": [8, 12], "restSec": 60, "group": "S2" },
+        {
+          "exerciseId": "incline-treadmill-walk",
+          "sets": 1,
+          "durationSec": [900, 1200],
+          "restSec": 0,
+          "notes": "10–12% incline, 5–6 km/h, hands off the rails.",
+          "es": { "notes": "Inclinación del 10–12 %, 5–6 km/h, sin agarrarte." }
+        }
+      ],
+      "es": { "name": "Día C — Prensa y peso muerto rumano", "notes": "Calienta 5 min en el remo o la bici antes de empezar. Termina caminando en cinta inclinada." }
+    },
+    {
+      "id": "D",
+      "name": "Day D — Conditioning",
+      "estMinutes": 40,
+      "notes": "Optional 4th day. Three pairs, 3 rounds each, rest only after the second move. Moderate weights: keep moving, don't chase records here.",
+      "items": [
+        {
+          "exerciseId": "kettlebell-swing",
+          "sets": 3,
+          "repRange": [12, 15],
+          "restSec": 60,
+          "group": "S1",
+          "warmup": true,
+          "notes": "Snap the hips; the arms just guide the bell.",
+          "es": { "notes": "Lanza con la cadera; los brazos solo guían la pesa." }
+        },
+        { "exerciseId": "push-up", "sets": 3, "repRange": [10, 15], "restSec": 60, "group": "S1" },
+        { "exerciseId": "db-thruster", "sets": 3, "repRange": [8, 10], "restSec": 60, "group": "S2" },
+        {
+          "exerciseId": "inverted-row",
+          "sets": 3,
+          "repRange": [8, 12],
+          "restSec": 60,
+          "group": "S2",
+          "notes": "Use the Smith machine bar at about hip height. Lower the bar to make it harder.",
+          "es": { "notes": "Usa la barra del multipower más o menos a la altura de la cadera. Bájala para hacerlo más difícil." }
+        },
+        { "exerciseId": "battle-rope-slams", "sets": 3, "durationSec": [30, 30], "restSec": 60, "group": "S3" },
+        { "exerciseId": "mountain-climber", "sets": 3, "durationSec": [30, 30], "restSec": 60, "group": "S3" },
+        {
+          "exerciseId": "ski-erg",
+          "sets": 1,
+          "durationSec": [600, 600],
+          "restSec": 0,
+          "notes": "10 rounds: 20 s hard, 40 s easy.",
+          "es": { "notes": "10 rondas: 20 s a tope y 40 s suave." }
+        }
+      ],
+      "es": { "name": "Día D — Acondicionamiento", "notes": "Cuarto día opcional. Tres parejas, 3 rondas cada una; descansa solo después del segundo ejercicio. Pesos moderados: sigue moviéndote, aquí no se buscan récords." }
+    }
+  ],
+  "es": {
+    "title": "Diciembre — Cuerpo completo, superseries más cortas",
+    "description": "Los mismos tres días de fuerza de cuerpo completo y el día opcional de acondicionamiento de noviembre, con accesorios nuevos. Los dos ejercicios pesados siguen a 3 series; todas las superseries pasan a 2 rondas. Cada día termina con 15–20 min de cinta, bici o SkiErg. Rota A → B → C y añade D en las semanas de 4 días (entre C y A).",
+    "whatsNew": [
+      "Las superseries pasan a 2 rondas en vez de 3. Los dos ejercicios pesados de cada día siguen a 3×4–6.",
+      "Accesorios nuevos: elevaciones laterales en polea, curl en polea, extensión de tríceps por encima de la cabeza, zancada atrás, y los remos cambian de día.",
+      "El cardio final sube a 15–20 min. La app te propone un poco más cada vez hasta llegar a 20.",
+      "Esta semana es más ligera: deja 3 repeticiones en reserva mientras encuentras tus pesos. Hace de semana de descarga.",
+      "El día D pasa a 3 rondas y termina en el SkiErg.",
+      "Reto nuevo: 4 horas de cardio en diciembre."
+    ]
+  },
+  "challenge": {
+    "type": "time",
+    "target": 14400,
+    "title": "4 hours of cardio in December",
+    "description": "Every minute on the treadmill, bike, air bike, SkiErg or rower counts, finishers included. Shown in seconds: 14,400 is 4 hours. Track it with the crew.",
+    "exerciseIds": [
+      "incline-treadmill-walk",
+      "treadmill",
+      "weighted-incline-walk",
+      "stationary-bike",
+      "air-bike",
+      "ski-erg",
+      "rowing-machine"
+    ],
+    "es": {
+      "title": "4 horas de cardio en diciembre",
+      "description": "Cuenta cada minuto en la cinta, la bici, la air bike, el SkiErg o el remo, también el cardio del final. Se muestra en segundos: 14 400 son 4 horas. Síguelo con tu grupo."
+    }
+  }
+}
