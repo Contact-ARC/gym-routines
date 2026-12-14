@@ -19,3 +19,12 @@ November 2026 (treadmill):
 November 2026 (full-body routine):
 - stationary bike shows Bicycling, Stationary; the air bike reuses those photos (the library's "Air Bike" is a crunch),
 - SkiErg reuses the straight-arm pulldown photos (the same pull, standing; there's no SkiErg in the library).
+
+December 2026 (bands, cables and at-home exercises):
+- band row, band face pull, band chest press, band curl, band triceps pushdown, kneeling band pulldown and band Pallof press
+  use the cable versions' photos (the same movement on a cable: Seated Cable Rows, Face Pull, Standing Cable Chest Press,
+  Standing Biceps Cable Curl, Triceps Pushdown, Kneeling High Pulley Row, Pallof Press),
+- band-assisted pull-up shows a regular pull-up, banded glute bridge shows Hip Lift with Band,
+- standing cable chest press shares its photos with the band chest press,
+- Nordic hamstring curl shows the floor glute-ham raise (the same movement),
+- burpee and jumping jacks have no photos (the library has none).

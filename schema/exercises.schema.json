@@ -40,12 +40,13 @@
             }
           },
           "resistance": {
-            "description": "Cardio machines with a difficulty setting: the app adds a Level (or Damper) stepper next to the minutes, remembers the last one and shows it with each set. kind: level (bikes, ellipticals) or damper (rowers, SkiErg).",
+            "description": "Cardio machines with a difficulty setting, and resistance bands: the app adds a Level (Damper, Band) stepper, remembers the last one and shows it with each set. kind: level (bikes, ellipticals), damper (rowers, SkiErg) or band (reps with a band, no weight; 1 = lightest, max 5 by default).",
             "type": "object",
             "additionalProperties": false,
             "required": ["kind"],
             "properties": {
-              "kind": { "enum": ["level", "damper"] },
+              "kind": { "enum": ["level", "damper", "band"] },
+              "assist": { "type": "boolean", "description": "Bands only: the band helps (band-assisted pull-ups), so a lighter band is progress." },
               "min": { "type": "integer", "minimum": 0, "maximum": 10 },
               "max": { "type": "integer", "minimum": 1, "maximum": 100 }
             }
@@ -113,6 +114,10 @@
               "pin"
             ],
             "description": "Omit for normal weights (uses the user's kg/lb). 'pin' for weight-stack machines: logged in kg/lb from app 0.9 (pin numbers if the user prefers)."
+          },
+          "bodyweightOk": {
+            "type": "boolean",
+            "description": "Weighted exercises you can also do with just your bodyweight (lunges, split squats): the app takes 0 as a bodyweight set."
           },
           "loadable": {
             "type": "boolean",

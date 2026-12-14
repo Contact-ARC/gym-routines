@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "app": {
-    "version": "0.16.1",
-    "notes": "Train together, redone: one slim line in your workout shows who's up (and the plates to change), and everything else is in one tidy sheet. Taking turns can be switched off when you're on different machines, you can start with your crew from Home's Next up card or any day's page, and Home tells you when someone in your crew is training together so you can join. Also: remove an exercise from today's workout from its ⋯ menu, with Undo.",
+    "version": "0.17.0",
+    "notes": "Your weight is yours: the app now fills in what you did last time and offers its suggestion with a Use button, instead of changing it for you (handy for heavy days and deload weeks). Pull-ups and push-ups keep progressing on reps, with added weight only as an offer. 42 new exercises: resistance bands, more cables and at-home bodyweight moves, plus an \"At home\" equipment preset. Set your EZ bar and Smith machine bar weights in Settings (0 if you don't know them). Also: runs and rides from your watch now count toward your streak.",
     "downloadUrl": "https://github.com/Contact-ARC/gym-app/releases/latest",
     "es": {
-      "notes": "Entrenar juntos, renovado: una línea fina en tu entrenamiento muestra a quién le toca (y los discos que cambiar), y todo lo demás está en una sola hoja ordenada. Puedes desactivar los turnos cuando estáis en máquinas distintas, empezar con tu crew desde la tarjeta Te toca de Inicio o desde la página de cualquier día, e Inicio te avisa cuando alguien de tu crew está entrenando junto para que te unas. Además: quita un ejercicio del entrenamiento de hoy desde su menú ⋯, con Deshacer."
+      "notes": "Tu peso lo decides tú: la app ahora rellena lo que hiciste la última vez y te ofrece su sugerencia con un botón Usar, en lugar de cambiártelo (útil en días pesados y semanas de descarga). Las dominadas y flexiones siguen progresando con repeticiones; añadir peso es solo una opción. 42 ejercicios nuevos: bandas elásticas, más polea y ejercicios en casa sin material, y un ajuste rápido de equipamiento «En casa». Pon el peso de tu barra Z y de la barra de la Smith en Ajustes (0 si no lo sabes). Además: las carreras y salidas en bici de tu reloj ahora cuentan para tu racha."
     }
   },
   "exercisesFile": "exercises.json",

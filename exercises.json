@@ -64,6 +64,7 @@
       "name": "Goblet Squat",
       "equipment": ["dumbbell"],
       "logType": "weight",
+      "bodyweightOk": true,
       "pattern": "squat",
       "incrementGroup": "dumbbell",
       "primary": ["quads", "glutes"],
@@ -245,6 +246,7 @@
       "name": "Barbell Hip Thrust",
       "equipment": ["barbell", "bench", "bar pad"],
       "logType": "weight",
+      "bodyweightOk": true,
       "pattern": "hip_extension",
       "incrementGroup": "lower",
       "primary": ["glutes"],
@@ -326,6 +328,7 @@
       "name": "Dumbbell Reverse Lunge",
       "equipment": ["dumbbells"],
       "logType": "weight",
+      "bodyweightOk": true,
       "pattern": "lunge",
       "incrementGroup": "dumbbell",
       "perSide": true,
@@ -362,6 +365,7 @@
       "name": "Dumbbell Bulgarian Split Squat",
       "equipment": ["dumbbells", "bench"],
       "logType": "weight",
+      "bodyweightOk": true,
       "pattern": "lunge",
       "incrementGroup": "dumbbell",
       "perSide": true,
@@ -1498,6 +1502,7 @@
       "name": "Single-Leg Dumbbell Calf Raise",
       "equipment": ["dumbbell", "plyo box or step"],
       "logType": "weight",
+      "bodyweightOk": true,
       "pattern": "calf_raise",
       "incrementGroup": "dumbbell",
       "perSide": true,
@@ -1996,6 +2001,7 @@
       "name": "Dumbbell Walking Lunge",
       "equipment": ["dumbbells"],
       "logType": "weight",
+      "bodyweightOk": true,
       "pattern": "lunge",
       "incrementGroup": "dumbbell",
       "perSide": true,
@@ -2032,6 +2038,7 @@
       "name": "Dumbbell Step-Up",
       "equipment": ["dumbbells", "plyo box or step"],
       "logType": "weight",
+      "bodyweightOk": true,
       "pattern": "lunge",
       "incrementGroup": "dumbbell",
       "perSide": true,
@@ -4730,6 +4737,1884 @@
         "mistakes": [
           "Agacharte en sentadilla en vez de flexionar la cadera.",
           "Tirar solo con los brazos estando de pie recto."
+        ]
+      }
+    },
+    {
+      "id": "band-pull-apart",
+      "name": "Band Pull-Apart",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "rear_delt",
+      "incrementGroup": "dumbbell",
+      "primary": ["rear_delts", "upper_back"],
+      "secondary": ["traps"],
+      "steps": [
+        "Hold the band in front of you at shoulder height, hands shoulder-width apart, arms straight.",
+        "Pull the band apart until it touches your chest, squeezing your shoulder blades together.",
+        "Return slowly with control."
+      ],
+      "cues": [
+        "Arms straight, not locked.",
+        "Shoulders down, away from your ears."
+      ],
+      "mistakes": [
+        "Bending the elbows to make it easier.",
+        "Arching the lower back."
+      ],
+      "alternatives": ["band-face-pull", "cable-face-pull", "db-rear-delt-fly"],
+      "images": ["images/band-pull-apart/0.jpg", "images/band-pull-apart/1.jpg"],
+      "es": {
+        "name": "Aperturas con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Sujeta la banda delante a la altura de los hombros, manos a la anchura de los hombros y brazos estirados.",
+          "Separa la banda hasta que toque el pecho, juntando las escápulas.",
+          "Vuelve despacio y con control."
+        ],
+        "cues": [
+          "Brazos rectos, sin bloquear.",
+          "Hombros abajo, lejos de las orejas."
+        ],
+        "mistakes": [
+          "Doblar los codos para que cueste menos.",
+          "Arquear la zona lumbar."
+        ]
+      }
+    },
+    {
+      "id": "band-face-pull",
+      "name": "Band Face Pull",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "rear_delt",
+      "incrementGroup": "dumbbell",
+      "primary": ["rear_delts", "upper_back"],
+      "secondary": ["traps"],
+      "setup": [
+        "Anchor the band at about forehead height."
+      ],
+      "steps": [
+        "Grab both ends of the band, thumbs toward you, and step back until it is taut.",
+        "Pull toward your face, separating your hands so they finish beside your ears.",
+        "Squeeze your upper back, then return slowly."
+      ],
+      "cues": [
+        "Elbows high and wide.",
+        "Finish like a \"double biceps\" pose."
+      ],
+      "mistakes": [
+        "Leaning back to pull.",
+        "Shrugging the shoulders up."
+      ],
+      "alternatives": ["cable-face-pull", "band-pull-apart"],
+      "images": ["images/band-face-pull/0.jpg", "images/band-face-pull/1.jpg"],
+      "es": {
+        "name": "Face pull con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "setup": [
+          "Ancla la banda más o menos a la altura de la frente."
+        ],
+        "steps": [
+          "Coge los dos extremos de la banda, pulgares hacia ti, y da un paso atrás hasta tensarla.",
+          "Tira hacia la cara, separando las manos para que terminen junto a las orejas.",
+          "Aprieta la parte alta de la espalda y vuelve despacio."
+        ],
+        "cues": [
+          "Codos altos y abiertos.",
+          "Termina como en una pose de «doble bíceps»."
+        ],
+        "mistakes": [
+          "Echarse atrás para tirar.",
+          "Subir los hombros hacia las orejas."
+        ]
+      }
+    },
+    {
+      "id": "band-row",
+      "name": "Seated Band Row",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "horizontal_pull",
+      "incrementGroup": "dumbbell",
+      "primary": ["upper_back", "lats"],
+      "secondary": ["biceps", "rear_delts"],
+      "steps": [
+        "Sit on the floor with legs straight, the band around your feet, one end in each hand.",
+        "Pull your hands to your waist, driving your elbows back and squeezing your shoulder blades.",
+        "Let your arms straighten slowly."
+      ],
+      "cues": [
+        "Chest up, back straight.",
+        "Elbows close to your sides."
+      ],
+      "mistakes": [
+        "Rocking back to finish the rep.",
+        "Rounding the back on the way forward."
+      ],
+      "alternatives": ["cable-seated-row", "one-arm-db-row", "inverted-row"],
+      "images": ["images/band-row/0.jpg", "images/band-row/1.jpg"],
+      "es": {
+        "name": "Remo sentado con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Siéntate en el suelo con las piernas estiradas, la banda alrededor de los pies y un extremo en cada mano.",
+          "Lleva las manos a la cintura, empujando los codos atrás y juntando las escápulas.",
+          "Estira los brazos despacio."
+        ],
+        "cues": [
+          "Pecho arriba, espalda recta.",
+          "Codos pegados al cuerpo."
+        ],
+        "mistakes": [
+          "Balancearse hacia atrás para acabar.",
+          "Redondear la espalda al volver."
+        ]
+      }
+    },
+    {
+      "id": "band-lat-pulldown",
+      "name": "Kneeling Band Pulldown",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "vertical_pull",
+      "incrementGroup": "dumbbell",
+      "primary": ["lats"],
+      "secondary": ["biceps", "upper_back"],
+      "setup": [
+        "Anchor the band high: the top of a door or a pull-up bar."
+      ],
+      "steps": [
+        "Kneel facing the anchor, arms up and straight, holding the band taut.",
+        "Pull your elbows down to your sides, bringing your hands to your upper chest.",
+        "Return slowly until your arms are straight again."
+      ],
+      "cues": [
+        "Lead with the elbows.",
+        "Chest up, slight lean back."
+      ],
+      "mistakes": [
+        "Pulling with the arms only.",
+        "Letting the band snap back up."
+      ],
+      "alternatives": ["cable-lat-pulldown", "band-assisted-pull-up", "pull-up"],
+      "images": ["images/band-lat-pulldown/0.jpg", "images/band-lat-pulldown/1.jpg"],
+      "es": {
+        "name": "Jalón con banda de rodillas",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "setup": [
+          "Ancla la banda arriba: en lo alto de una puerta o en una barra de dominadas."
+        ],
+        "steps": [
+          "De rodillas frente al anclaje, brazos arriba y estirados, con la banda tensa.",
+          "Baja los codos hacia los costados, llevando las manos a la parte alta del pecho.",
+          "Vuelve despacio hasta estirar los brazos."
+        ],
+        "cues": [
+          "Tira con los codos.",
+          "Pecho arriba, ligeramente inclinado atrás."
+        ],
+        "mistakes": [
+          "Tirar solo con los brazos.",
+          "Dejar que la banda suba de golpe."
+        ]
+      }
+    },
+    {
+      "id": "band-assisted-pull-up",
+      "name": "Band-Assisted Pull-Up",
+      "equipment": ["pull-up bar", "resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5,
+        "assist": true
+      },
+      "pattern": "vertical_pull",
+      "incrementGroup": "dumbbell",
+      "primary": ["lats", "upper_back"],
+      "secondary": ["biceps"],
+      "steps": [
+        "Loop the band over the bar and put one knee or foot in it.",
+        "From a dead hang, pull until your chin is over the bar.",
+        "Lower all the way down under control."
+      ],
+      "cues": [
+        "A lighter band means less help: work toward band 1, then none.",
+        "Full hang at the bottom."
+      ],
+      "mistakes": [
+        "Bouncing out of the bottom on the band.",
+        "Half reps."
+      ],
+      "alternatives": ["pull-up", "assisted-pull-up-machine", "cable-lat-pulldown"],
+      "images": ["images/band-assisted-pull-up/0.jpg", "images/band-assisted-pull-up/1.jpg"],
+      "es": {
+        "name": "Dominada asistida con banda",
+        "equipment": ["barra de dominadas", "banda elástica"],
+        "steps": [
+          "Pasa la banda por la barra y mete una rodilla o un pie en ella.",
+          "Desde colgado con los brazos estirados, tira hasta pasar la barbilla por encima de la barra.",
+          "Baja del todo con control."
+        ],
+        "cues": [
+          "Una banda más suave ayuda menos: ve bajando hasta la banda 1, y luego sin banda.",
+          "Brazos estirados abajo del todo."
+        ],
+        "mistakes": [
+          "Rebotar abajo con la banda.",
+          "Hacer medias repeticiones."
+        ]
+      }
+    },
+    {
+      "id": "band-chest-press",
+      "name": "Band Chest Press",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "horizontal_push",
+      "incrementGroup": "dumbbell",
+      "primary": ["chest"],
+      "secondary": ["front_delts", "triceps"],
+      "steps": [
+        "Anchor the band behind you at chest height and face away, one end in each hand.",
+        "Step forward until it is taut, hands beside your chest.",
+        "Press forward until your arms are straight, then return slowly."
+      ],
+      "cues": [
+        "Staggered stance for balance.",
+        "Squeeze your chest at the front."
+      ],
+      "mistakes": [
+        "Elbows flaring straight out.",
+        "Letting the band pull you back."
+      ],
+      "alternatives": ["push-up", "cable-chest-press", "db-bench-press"],
+      "images": ["images/band-chest-press/0.jpg", "images/band-chest-press/1.jpg"],
+      "es": {
+        "name": "Press de pecho con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "steps": [
+          "Ancla la banda detrás de ti a la altura del pecho y mira hacia delante, con un extremo en cada mano.",
+          "Da un paso adelante hasta tensarla, con las manos junto al pecho.",
+          "Empuja hasta estirar los brazos y vuelve despacio."
+        ],
+        "cues": [
+          "Un pie adelantado para tener equilibrio.",
+          "Aprieta el pecho delante."
+        ],
+        "mistakes": [
+          "Abrir los codos hacia los lados.",
+          "Dejar que la banda te tire hacia atrás."
+        ]
+      }
+    },
+    {
+      "id": "band-chest-fly",
+      "name": "Band Chest Fly",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "chest_fly",
+      "incrementGroup": "dumbbell",
+      "primary": ["chest"],
+      "secondary": ["front_delts"],
+      "steps": [
+        "Anchor the band behind you at chest height and hold one end in each hand, arms out wide.",
+        "Bring your hands together in front of your chest in a wide arc.",
+        "Open back out slowly."
+      ],
+      "cues": [
+        "Soft bend in the elbows, kept the same all the way.",
+        "Squeeze at the middle."
+      ],
+      "mistakes": [
+        "Turning it into a press.",
+        "Going so far back it pulls on the shoulders."
+      ],
+      "alternatives": ["cable-fly", "db-fly", "pec-deck"],
+      "images": ["images/band-chest-fly/0.jpg", "images/band-chest-fly/1.jpg"],
+      "es": {
+        "name": "Aperturas de pecho con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "steps": [
+          "Ancla la banda detrás de ti a la altura del pecho y coge un extremo en cada mano, con los brazos abiertos.",
+          "Junta las manos delante del pecho en un arco amplio.",
+          "Vuelve a abrir despacio."
+        ],
+        "cues": [
+          "Codos un poco flexionados, siempre igual.",
+          "Aprieta en el centro."
+        ],
+        "mistakes": [
+          "Convertirlo en un press.",
+          "Abrir tanto que tire de los hombros."
+        ]
+      }
+    },
+    {
+      "id": "band-overhead-press",
+      "name": "Band Overhead Press",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "vertical_push",
+      "incrementGroup": "dumbbell",
+      "primary": ["front_delts", "side_delts"],
+      "secondary": ["triceps"],
+      "steps": [
+        "Stand on the middle of the band, feet shoulder-width apart, an end in each hand at shoulder height.",
+        "Press your hands straight up overhead.",
+        "Lower back to your shoulders slowly."
+      ],
+      "cues": [
+        "Ribs down, glutes tight.",
+        "Finish with biceps by your ears."
+      ],
+      "mistakes": [
+        "Leaning back to finish.",
+        "Feet too close: the band slips."
+      ],
+      "alternatives": ["seated-db-shoulder-press", "barbell-overhead-press", "arnold-press"],
+      "images": ["images/band-overhead-press/0.jpg", "images/band-overhead-press/1.jpg"],
+      "es": {
+        "name": "Press de hombros con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Pisa el centro de la banda con los pies a la anchura de los hombros y un extremo en cada mano a la altura de los hombros.",
+          "Empuja las manos hacia arriba por encima de la cabeza.",
+          "Baja despacio hasta los hombros."
+        ],
+        "cues": [
+          "Costillas abajo, glúteos apretados.",
+          "Termina con los bíceps junto a las orejas."
+        ],
+        "mistakes": [
+          "Echarse atrás para acabar.",
+          "Pies demasiado juntos: la banda se escapa."
+        ]
+      }
+    },
+    {
+      "id": "band-lateral-raise",
+      "name": "Band Lateral Raise",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "lateral_raise",
+      "incrementGroup": "dumbbell",
+      "primary": ["side_delts"],
+      "secondary": ["traps"],
+      "steps": [
+        "Stand on the middle of the band, an end in each hand at your sides.",
+        "Raise your arms out to the sides to shoulder height.",
+        "Lower slowly."
+      ],
+      "cues": [
+        "Lead with the elbows.",
+        "Slight bend in the elbows."
+      ],
+      "mistakes": [
+        "Shrugging up.",
+        "Swinging the body."
+      ],
+      "alternatives": ["db-lateral-raise", "cable-lateral-raise"],
+      "images": ["images/band-lateral-raise/0.jpg", "images/band-lateral-raise/1.jpg"],
+      "es": {
+        "name": "Elevaciones laterales con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Pisa el centro de la banda con un extremo en cada mano junto a los costados.",
+          "Sube los brazos hacia los lados hasta la altura de los hombros.",
+          "Baja despacio."
+        ],
+        "cues": [
+          "Sube con los codos.",
+          "Codos un poco flexionados."
+        ],
+        "mistakes": [
+          "Encoger los hombros.",
+          "Balancear el cuerpo."
+        ]
+      }
+    },
+    {
+      "id": "band-curl",
+      "name": "Band Curl",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "curl",
+      "incrementGroup": "dumbbell",
+      "primary": ["biceps"],
+      "secondary": ["forearms"],
+      "steps": [
+        "Stand on the middle of the band, an end in each hand, palms forward.",
+        "Curl your hands up toward your shoulders.",
+        "Lower slowly until your arms are straight."
+      ],
+      "cues": [
+        "Elbows pinned to your sides.",
+        "Squeeze at the top."
+      ],
+      "mistakes": [
+        "Swinging the hips.",
+        "Elbows drifting forward."
+      ],
+      "alternatives": ["db-curl", "cable-curl", "db-hammer-curl"],
+      "images": ["images/band-curl/0.jpg", "images/band-curl/1.jpg"],
+      "es": {
+        "name": "Curl con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Pisa el centro de la banda con un extremo en cada mano y las palmas hacia delante.",
+          "Sube las manos hacia los hombros.",
+          "Baja despacio hasta estirar los brazos."
+        ],
+        "cues": [
+          "Codos pegados al cuerpo.",
+          "Aprieta arriba."
+        ],
+        "mistakes": [
+          "Balancear la cadera.",
+          "Adelantar los codos."
+        ]
+      }
+    },
+    {
+      "id": "band-overhead-triceps-extension",
+      "name": "Band Overhead Triceps Extension",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "triceps_extension",
+      "perSide": true,
+      "incrementGroup": "dumbbell",
+      "primary": ["triceps"],
+      "steps": [
+        "Stand on one end of the band and hold the other behind your head, elbow pointing up.",
+        "Straighten your arm overhead.",
+        "Lower your hand back behind your head slowly."
+      ],
+      "cues": [
+        "Elbow stays pointing up.",
+        "Full stretch at the bottom."
+      ],
+      "mistakes": [
+        "Elbow flaring out.",
+        "Arching the lower back."
+      ],
+      "alternatives": ["overhead-cable-triceps-extension", "db-overhead-triceps-extension"],
+      "images": ["images/band-overhead-triceps-extension/0.jpg", "images/band-overhead-triceps-extension/1.jpg"],
+      "es": {
+        "name": "Extensión de tríceps sobre la cabeza con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Pisa un extremo de la banda y sujeta el otro detrás de la cabeza, con el codo hacia arriba.",
+          "Estira el brazo por encima de la cabeza.",
+          "Baja la mano despacio detrás de la cabeza."
+        ],
+        "cues": [
+          "El codo sigue apuntando arriba.",
+          "Estira bien abajo."
+        ],
+        "mistakes": [
+          "Abrir el codo.",
+          "Arquear la zona lumbar."
+        ]
+      }
+    },
+    {
+      "id": "band-triceps-pushdown",
+      "name": "Band Triceps Pushdown",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "triceps_extension",
+      "incrementGroup": "dumbbell",
+      "primary": ["triceps"],
+      "setup": [
+        "Anchor the band high: the top of a door or a pull-up bar."
+      ],
+      "steps": [
+        "Anchor the band high and hold it with elbows bent at your sides.",
+        "Push your hands down until your arms are straight.",
+        "Let them come back up slowly to about chest height."
+      ],
+      "cues": [
+        "Elbows pinned to your sides.",
+        "Squeeze at the bottom."
+      ],
+      "mistakes": [
+        "Leaning over the band.",
+        "Elbows moving forward and back."
+      ],
+      "alternatives": ["cable-rope-pushdown", "cable-bar-pushdown", "bench-dip"],
+      "images": ["images/band-triceps-pushdown/0.jpg", "images/band-triceps-pushdown/1.jpg"],
+      "es": {
+        "name": "Extensión de tríceps hacia abajo con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "setup": [
+          "Ancla la banda arriba: en lo alto de una puerta o en una barra de dominadas."
+        ],
+        "steps": [
+          "Ancla la banda arriba y sujétala con los codos flexionados junto al cuerpo.",
+          "Empuja las manos hacia abajo hasta estirar los brazos.",
+          "Deja que suban despacio hasta más o menos el pecho."
+        ],
+        "cues": [
+          "Codos pegados al cuerpo.",
+          "Aprieta abajo."
+        ],
+        "mistakes": [
+          "Echarse encima de la banda.",
+          "Mover los codos adelante y atrás."
+        ]
+      }
+    },
+    {
+      "id": "band-squat",
+      "name": "Band Squat",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "squat",
+      "incrementGroup": "dumbbell",
+      "primary": ["quads", "glutes"],
+      "secondary": ["adductors"],
+      "steps": [
+        "Stand on the band, feet shoulder-width apart, and hold the ends at your shoulders.",
+        "Sit down and back until your thighs are about parallel.",
+        "Drive up through your whole foot."
+      ],
+      "cues": [
+        "Knees follow your toes.",
+        "Chest up."
+      ],
+      "mistakes": [
+        "Knees caving in.",
+        "Heels lifting."
+      ],
+      "alternatives": ["goblet-squat", "bodyweight-squat", "barbell-back-squat"],
+      "images": ["images/band-squat/0.jpg", "images/band-squat/1.jpg"],
+      "es": {
+        "name": "Sentadilla con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Pisa la banda con los pies a la anchura de los hombros y sujeta los extremos a la altura de los hombros.",
+          "Baja sentándote atrás hasta que los muslos queden más o menos paralelos.",
+          "Sube empujando con todo el pie."
+        ],
+        "cues": [
+          "Rodillas en la línea de los pies.",
+          "Pecho arriba."
+        ],
+        "mistakes": [
+          "Meter las rodillas hacia dentro.",
+          "Levantar los talones."
+        ]
+      }
+    },
+    {
+      "id": "band-good-morning",
+      "name": "Band Good Morning",
+      "equipment": ["resistance band"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "hinge",
+      "incrementGroup": "dumbbell",
+      "primary": ["hamstrings", "glutes"],
+      "secondary": ["lower_back"],
+      "steps": [
+        "Stand on the band and loop the other end behind your neck, across your upper back.",
+        "Push your hips back with a slight bend in the knees until your torso is nearly flat.",
+        "Drive your hips forward to stand tall."
+      ],
+      "cues": [
+        "Flat back the whole way.",
+        "Feel the stretch in your hamstrings."
+      ],
+      "mistakes": [
+        "Rounding the back.",
+        "Bending the knees into a squat."
+      ],
+      "alternatives": ["barbell-rdl", "db-rdl", "barbell-good-morning"],
+      "images": ["images/band-good-morning/0.jpg", "images/band-good-morning/1.jpg"],
+      "es": {
+        "name": "Buenos días con banda",
+        "equipment": ["banda elástica"],
+        "steps": [
+          "Pisa la banda y pasa el otro extremo por detrás del cuello, sobre la parte alta de la espalda.",
+          "Lleva la cadera atrás con las rodillas un poco flexionadas hasta que el torso quede casi horizontal.",
+          "Empuja la cadera adelante para volver a estar de pie."
+        ],
+        "cues": [
+          "Espalda recta todo el rato.",
+          "Nota el estiramiento en los isquios."
+        ],
+        "mistakes": [
+          "Redondear la espalda.",
+          "Doblar las rodillas como en una sentadilla."
+        ]
+      }
+    },
+    {
+      "id": "band-pull-through",
+      "name": "Band Pull-Through",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "hip_extension",
+      "incrementGroup": "dumbbell",
+      "primary": ["glutes", "hamstrings"],
+      "steps": [
+        "Anchor the band low behind you, face away and hold it between your legs.",
+        "Hinge back, letting your hands go through your legs.",
+        "Squeeze your glutes to drive your hips forward and stand tall."
+      ],
+      "cues": [
+        "Arms just hold on: the hips do the work.",
+        "Lock out with a glute squeeze."
+      ],
+      "mistakes": [
+        "Squatting instead of hinging.",
+        "Pulling with the arms."
+      ],
+      "alternatives": ["cable-pull-through", "kettlebell-swing", "glute-bridge"],
+      "images": ["images/band-pull-through/0.jpg", "images/band-pull-through/1.jpg"],
+      "es": {
+        "name": "Pull-through con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "steps": [
+          "Ancla la banda abajo detrás de ti, mira hacia delante y sujétala entre las piernas.",
+          "Lleva la cadera atrás dejando que las manos pasen entre las piernas.",
+          "Aprieta los glúteos para llevar la cadera adelante y ponerte de pie."
+        ],
+        "cues": [
+          "Los brazos solo sujetan: trabaja la cadera.",
+          "Termina apretando los glúteos."
+        ],
+        "mistakes": [
+          "Hacer una sentadilla en lugar de llevar la cadera atrás.",
+          "Tirar con los brazos."
+        ]
+      }
+    },
+    {
+      "id": "band-glute-bridge",
+      "name": "Banded Glute Bridge",
+      "equipment": ["resistance band", "mat"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "hip_extension",
+      "incrementGroup": "dumbbell",
+      "primary": ["glutes"],
+      "secondary": ["hamstrings"],
+      "steps": [
+        "Lie on your back, knees bent, with the band across your hips and its ends pinned under your hands (or dumbbells).",
+        "Push through your heels to lift your hips.",
+        "Squeeze your glutes at the top, then lower slowly."
+      ],
+      "cues": [
+        "Ribs down.",
+        "Pause at the top."
+      ],
+      "mistakes": [
+        "Pushing through the toes.",
+        "Arching the lower back at the top."
+      ],
+      "alternatives": ["glute-bridge", "barbell-hip-thrust", "single-leg-glute-bridge"],
+      "images": ["images/band-glute-bridge/0.jpg", "images/band-glute-bridge/1.jpg"],
+      "es": {
+        "name": "Puente de glúteos con banda",
+        "equipment": ["banda elástica", "esterilla"],
+        "steps": [
+          "Túmbate boca arriba con las rodillas flexionadas y la banda sobre la cadera, con los extremos sujetos bajo las manos (o unas mancuernas).",
+          "Empuja con los talones para subir la cadera.",
+          "Aprieta los glúteos arriba y baja despacio."
+        ],
+        "cues": [
+          "Costillas abajo.",
+          "Pausa arriba."
+        ],
+        "mistakes": [
+          "Empujar con las puntas de los pies.",
+          "Arquear la zona lumbar arriba."
+        ]
+      }
+    },
+    {
+      "id": "band-monster-walk",
+      "name": "Band Monster Walk",
+      "equipment": ["mini band (loop band)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "hip_abduction",
+      "perSide": true,
+      "incrementGroup": "dumbbell",
+      "primary": ["glutes"],
+      "steps": [
+        "Put the mini band around your legs just above the knees (or around the ankles for harder).",
+        "Get into a quarter squat, feet hip-width apart.",
+        "Step diagonally forward and out, alternating sides; count steps on each side."
+      ],
+      "cues": [
+        "Keep the band taut the whole time.",
+        "Knees push out."
+      ],
+      "mistakes": [
+        "Standing up between steps.",
+        "Knees caving in."
+      ],
+      "alternatives": ["cable-hip-abduction", "hip-abduction-machine"],
+      "images": ["images/band-monster-walk/0.jpg", "images/band-monster-walk/1.jpg"],
+      "es": {
+        "name": "Monster walk con banda",
+        "equipment": ["minibanda (banda circular)"],
+        "steps": [
+          "Pon la minibanda alrededor de las piernas justo por encima de las rodillas (o en los tobillos, más difícil).",
+          "Ponte en un cuarto de sentadilla con los pies a la anchura de la cadera.",
+          "Da pasos en diagonal hacia delante y hacia fuera, alternando; cuenta los pasos de cada lado."
+        ],
+        "cues": [
+          "La banda siempre tensa.",
+          "Empuja las rodillas hacia fuera."
+        ],
+        "mistakes": [
+          "Ponerse de pie entre pasos.",
+          "Meter las rodillas hacia dentro."
+        ]
+      }
+    },
+    {
+      "id": "band-external-rotation",
+      "name": "Band External Rotation",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "external_rotation",
+      "perSide": true,
+      "incrementGroup": "dumbbell",
+      "primary": ["rear_delts"],
+      "secondary": ["upper_back"],
+      "steps": [
+        "Anchor the band at elbow height and stand side-on, the far hand holding it.",
+        "With your elbow tucked to your side and bent to 90°, rotate your forearm out.",
+        "Return slowly."
+      ],
+      "cues": [
+        "A rolled towel under the elbow keeps it in place.",
+        "Slow and light."
+      ],
+      "mistakes": [
+        "Elbow leaving your side.",
+        "Twisting the torso."
+      ],
+      "alternatives": ["cable-external-rotation", "cable-face-pull"],
+      "images": ["images/band-external-rotation/0.jpg", "images/band-external-rotation/1.jpg"],
+      "es": {
+        "name": "Rotación externa con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "steps": [
+          "Ancla la banda a la altura del codo y ponte de lado, sujetándola con la mano más alejada.",
+          "Con el codo pegado al costado y flexionado a 90°, gira el antebrazo hacia fuera.",
+          "Vuelve despacio."
+        ],
+        "cues": [
+          "Una toalla enrollada bajo el codo ayuda a que no se mueva.",
+          "Lento y suave."
+        ],
+        "mistakes": [
+          "Separar el codo del cuerpo.",
+          "Girar el tronco."
+        ]
+      }
+    },
+    {
+      "id": "band-kickback",
+      "name": "Band Glute Kickback",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "hip_extension",
+      "perSide": true,
+      "incrementGroup": "dumbbell",
+      "primary": ["glutes"],
+      "secondary": ["hamstrings"],
+      "steps": [
+        "Anchor the band low in front of you and loop it around one ankle.",
+        "Holding on for balance, kick the leg back without arching your back.",
+        "Squeeze your glute, then return slowly."
+      ],
+      "cues": [
+        "Hips square to the front.",
+        "Small range, big squeeze."
+      ],
+      "mistakes": [
+        "Arching the lower back to go further.",
+        "Swinging the leg."
+      ],
+      "alternatives": ["cable-glute-kickback", "single-leg-glute-bridge"],
+      "images": ["images/band-kickback/0.jpg", "images/band-kickback/1.jpg"],
+      "es": {
+        "name": "Patada de glúteo con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "steps": [
+          "Ancla la banda abajo delante de ti y pásala por un tobillo.",
+          "Sujetándote para no perder el equilibrio, lleva la pierna atrás sin arquear la espalda.",
+          "Aprieta el glúteo y vuelve despacio."
+        ],
+        "cues": [
+          "Cadera mirando al frente.",
+          "Poco recorrido, mucho apretón."
+        ],
+        "mistakes": [
+          "Arquear la zona lumbar para llegar más lejos.",
+          "Balancear la pierna."
+        ]
+      }
+    },
+    {
+      "id": "band-pallof-press",
+      "name": "Band Pallof Press",
+      "equipment": ["resistance band", "anchor (door anchor or post)"],
+      "logType": "bodyweight",
+      "resistance": {
+        "kind": "band",
+        "min": 1,
+        "max": 5
+      },
+      "pattern": "core_stability",
+      "perSide": true,
+      "incrementGroup": "dumbbell",
+      "primary": ["obliques", "abs"],
+      "secondary": ["glutes"],
+      "steps": [
+        "Anchor the band at chest height and stand side-on, holding it at your chest with both hands.",
+        "Press your hands straight out in front and hold for a second without letting them turn.",
+        "Bring them back to your chest."
+      ],
+      "cues": [
+        "Stand tall, glutes tight.",
+        "The further from the anchor, the harder."
+      ],
+      "mistakes": [
+        "Rotating toward the anchor.",
+        "Holding your breath."
+      ],
+      "alternatives": ["pallof-press", "plank", "side-plank"],
+      "images": ["images/band-pallof-press/0.jpg", "images/band-pallof-press/1.jpg"],
+      "es": {
+        "name": "Press Pallof con banda",
+        "equipment": ["banda elástica", "anclaje (de puerta o un poste)"],
+        "steps": [
+          "Ancla la banda a la altura del pecho y ponte de lado, sujetándola junto al pecho con las dos manos.",
+          "Empuja las manos al frente y aguanta un segundo sin dejar que giren.",
+          "Vuelve a llevarlas al pecho."
+        ],
+        "cues": [
+          "Bien erguido, glúteos apretados.",
+          "Cuanto más lejos del anclaje, más difícil."
+        ],
+        "mistakes": [
+          "Girar hacia el anclaje.",
+          "Aguantar la respiración."
+        ]
+      }
+    },
+    {
+      "id": "cable-chest-press",
+      "name": "Standing Cable Chest Press",
+      "equipment": ["cable stack", "D-handle"],
+      "logType": "weight",
+      "pattern": "horizontal_push",
+      "loadUnit": "pin",
+      "primary": ["chest"],
+      "secondary": ["front_delts", "triceps"],
+      "steps": [
+        "Set both pulleys at chest height, take a handle in each hand and step forward.",
+        "Press forward until your arms are straight and your hands meet.",
+        "Return slowly until your hands are beside your chest."
+      ],
+      "cues": [
+        "Staggered stance.",
+        "Squeeze your chest at the front."
+      ],
+      "mistakes": [
+        "Leaning forward into the press.",
+        "Elbows flaring straight out."
+      ],
+      "alternatives": ["machine-chest-press", "db-bench-press", "band-chest-press"],
+      "images": ["images/cable-chest-press/0.jpg", "images/cable-chest-press/1.jpg"],
+      "es": {
+        "name": "Press de pecho de pie en polea",
+        "equipment": ["polea", "agarre en D"],
+        "steps": [
+          "Pon las dos poleas a la altura del pecho, coge un agarre en cada mano y da un paso adelante.",
+          "Empuja hasta estirar los brazos y juntar las manos.",
+          "Vuelve despacio hasta tener las manos junto al pecho."
+        ],
+        "cues": [
+          "Un pie adelantado.",
+          "Aprieta el pecho delante."
+        ],
+        "mistakes": [
+          "Inclinarse hacia delante al empujar.",
+          "Abrir los codos hacia los lados."
+        ]
+      }
+    },
+    {
+      "id": "single-arm-cable-row",
+      "name": "Single-Arm Cable Row",
+      "equipment": ["cable stack", "D-handle"],
+      "logType": "weight",
+      "pattern": "horizontal_pull",
+      "loadUnit": "pin",
+      "perSide": true,
+      "primary": ["upper_back", "lats"],
+      "secondary": ["biceps", "rear_delts"],
+      "steps": [
+        "Sit at a low pulley with a single handle, arm straight in front.",
+        "Row the handle to your waist, elbow close to your side.",
+        "Let your arm straighten slowly, reaching forward a little."
+      ],
+      "cues": [
+        "Chest up.",
+        "Finish with the shoulder blade back."
+      ],
+      "mistakes": [
+        "Twisting the torso to pull.",
+        "Shrugging."
+      ],
+      "alternatives": ["cable-seated-row", "one-arm-db-row", "chest-supported-db-row"],
+      "images": ["images/single-arm-cable-row/0.jpg", "images/single-arm-cable-row/1.jpg"],
+      "es": {
+        "name": "Remo a una mano en polea",
+        "equipment": ["polea", "agarre en D"],
+        "steps": [
+          "Siéntate en una polea baja con un agarre, el brazo estirado delante.",
+          "Lleva el agarre a la cintura con el codo pegado al cuerpo.",
+          "Estira el brazo despacio, alargando un poco hacia delante."
+        ],
+        "cues": [
+          "Pecho arriba.",
+          "Termina con la escápula atrás."
+        ],
+        "mistakes": [
+          "Girar el tronco para tirar.",
+          "Encoger el hombro."
+        ]
+      }
+    },
+    {
+      "id": "single-arm-lat-pulldown",
+      "name": "Single-Arm Lat Pulldown",
+      "equipment": ["cable stack", "D-handle"],
+      "logType": "weight",
+      "pattern": "vertical_pull",
+      "loadUnit": "pin",
+      "perSide": true,
+      "primary": ["lats"],
+      "secondary": ["biceps", "upper_back"],
+      "steps": [
+        "Sit or kneel at a high pulley holding a single handle, arm straight up.",
+        "Pull your elbow down to your side, bringing the handle to your shoulder.",
+        "Let the arm go back up slowly to a full stretch."
+      ],
+      "cues": [
+        "Lead with the elbow.",
+        "Full stretch at the top."
+      ],
+      "mistakes": [
+        "Leaning to the side.",
+        "Pulling with the biceps."
+      ],
+      "alternatives": ["cable-lat-pulldown", "pull-up", "band-lat-pulldown"],
+      "images": ["images/single-arm-lat-pulldown/0.jpg", "images/single-arm-lat-pulldown/1.jpg"],
+      "es": {
+        "name": "Jalón al pecho a una mano",
+        "equipment": ["polea", "agarre en D"],
+        "steps": [
+          "Siéntate o arrodíllate en una polea alta con un agarre, el brazo estirado arriba.",
+          "Baja el codo hacia el costado, llevando el agarre al hombro.",
+          "Deja que el brazo suba despacio hasta estirar bien."
+        ],
+        "cues": [
+          "Tira con el codo.",
+          "Estira bien arriba."
+        ],
+        "mistakes": [
+          "Inclinarse hacia un lado.",
+          "Tirar con el bíceps."
+        ]
+      }
+    },
+    {
+      "id": "cable-hammer-curl",
+      "name": "Cable Rope Hammer Curl",
+      "equipment": ["cable stack", "rope"],
+      "logType": "weight",
+      "pattern": "curl",
+      "loadUnit": "pin",
+      "primary": ["biceps", "forearms"],
+      "steps": [
+        "Set the pulley low with the rope, palms facing each other.",
+        "Curl the rope up toward your shoulders, elbows at your sides.",
+        "Lower slowly."
+      ],
+      "cues": [
+        "Elbows still.",
+        "Squeeze at the top."
+      ],
+      "mistakes": [
+        "Swinging the body.",
+        "Elbows drifting forward."
+      ],
+      "alternatives": ["db-hammer-curl", "cable-curl"],
+      "images": ["images/cable-hammer-curl/0.jpg", "images/cable-hammer-curl/1.jpg"],
+      "es": {
+        "name": "Curl martillo en polea con cuerda",
+        "equipment": ["polea", "cuerda"],
+        "steps": [
+          "Pon la polea abajo con la cuerda, las palmas mirándose.",
+          "Sube la cuerda hacia los hombros con los codos junto al cuerpo.",
+          "Baja despacio."
+        ],
+        "cues": [
+          "Codos quietos.",
+          "Aprieta arriba."
+        ],
+        "mistakes": [
+          "Balancear el cuerpo.",
+          "Adelantar los codos."
+        ]
+      }
+    },
+    {
+      "id": "cable-front-raise",
+      "name": "Cable Front Raise",
+      "equipment": ["cable stack", "D-handle"],
+      "logType": "weight",
+      "pattern": "front_raise",
+      "loadUnit": "pin",
+      "perSide": true,
+      "primary": ["front_delts"],
+      "secondary": ["side_delts"],
+      "steps": [
+        "Stand with your back to a low pulley, the handle between your legs.",
+        "Raise your straight arm in front of you to shoulder height.",
+        "Lower slowly."
+      ],
+      "cues": [
+        "Slight bend in the elbow.",
+        "Stop at shoulder height."
+      ],
+      "mistakes": [
+        "Leaning back to lift.",
+        "Shrugging."
+      ],
+      "alternatives": ["db-front-raise", "seated-db-shoulder-press"],
+      "images": ["images/cable-front-raise/0.jpg", "images/cable-front-raise/1.jpg"],
+      "es": {
+        "name": "Elevación frontal en polea",
+        "equipment": ["polea", "agarre en D"],
+        "steps": [
+          "De espaldas a una polea baja, con el agarre entre las piernas.",
+          "Sube el brazo estirado por delante hasta la altura del hombro.",
+          "Baja despacio."
+        ],
+        "cues": [
+          "Codo un poco flexionado.",
+          "Para a la altura del hombro."
+        ],
+        "mistakes": [
+          "Echarse atrás para subir.",
+          "Encoger los hombros."
+        ]
+      }
+    },
+    {
+      "id": "cable-shrug",
+      "name": "Cable Shrug",
+      "equipment": ["cable stack", "straight bar"],
+      "logType": "weight",
+      "pattern": "shrug",
+      "loadUnit": "pin",
+      "primary": ["traps"],
+      "steps": [
+        "Hold a straight bar on a low pulley at arm's length.",
+        "Shrug your shoulders straight up toward your ears.",
+        "Pause, then lower slowly."
+      ],
+      "cues": [
+        "Straight up, no rolling.",
+        "Arms stay long."
+      ],
+      "mistakes": [
+        "Bending the elbows.",
+        "Rolling the shoulders."
+      ],
+      "alternatives": ["db-shrug"],
+      "images": ["images/cable-shrug/0.jpg", "images/cable-shrug/1.jpg"],
+      "es": {
+        "name": "Encogimientos en polea",
+        "equipment": ["polea", "barra recta"],
+        "steps": [
+          "Sujeta una barra recta en una polea baja con los brazos estirados.",
+          "Sube los hombros hacia las orejas.",
+          "Pausa y baja despacio."
+        ],
+        "cues": [
+          "Recto hacia arriba, sin girar.",
+          "Brazos estirados."
+        ],
+        "mistakes": [
+          "Doblar los codos.",
+          "Hacer círculos con los hombros."
+        ]
+      }
+    },
+    {
+      "id": "cable-shoulder-press",
+      "name": "Cable Shoulder Press",
+      "equipment": ["cable stack", "D-handle"],
+      "logType": "weight",
+      "pattern": "vertical_push",
+      "loadUnit": "pin",
+      "primary": ["front_delts", "side_delts"],
+      "secondary": ["triceps"],
+      "steps": [
+        "Set both pulleys low and stand (or sit on a bench) between them, a handle at each shoulder.",
+        "Press both handles straight up overhead.",
+        "Lower slowly back to your shoulders."
+      ],
+      "cues": [
+        "Ribs down.",
+        "Press in a slight arc."
+      ],
+      "mistakes": [
+        "Arching the back.",
+        "Half reps at the bottom."
+      ],
+      "alternatives": ["seated-db-shoulder-press", "machine-shoulder-press", "band-overhead-press"],
+      "images": ["images/cable-shoulder-press/0.jpg", "images/cable-shoulder-press/1.jpg"],
+      "es": {
+        "name": "Press de hombros en polea",
+        "equipment": ["polea", "agarre en D"],
+        "steps": [
+          "Pon las dos poleas abajo y colócate de pie (o sentado en un banco) entre ellas, con un agarre en cada hombro.",
+          "Empuja los dos agarres hacia arriba.",
+          "Baja despacio hasta los hombros."
+        ],
+        "cues": [
+          "Costillas abajo.",
+          "Empuja en un pequeño arco."
+        ],
+        "mistakes": [
+          "Arquear la espalda.",
+          "Quedarse corto abajo."
+        ]
+      }
+    },
+    {
+      "id": "cable-preacher-curl",
+      "name": "Cable Preacher Curl",
+      "equipment": ["cable stack", "preacher curl bench", "straight bar"],
+      "logType": "weight",
+      "pattern": "curl",
+      "loadUnit": "pin",
+      "primary": ["biceps"],
+      "secondary": ["forearms"],
+      "steps": [
+        "Put a preacher bench in front of a low pulley and hold the bar with your upper arms on the pad.",
+        "Curl the bar up toward your chin.",
+        "Lower slowly to almost straight arms."
+      ],
+      "cues": [
+        "Upper arms stay on the pad.",
+        "Control the bottom."
+      ],
+      "mistakes": [
+        "Lifting the elbows off the pad.",
+        "Dropping fast at the bottom."
+      ],
+      "alternatives": ["preacher-curl", "cable-curl", "ez-bar-curl"],
+      "images": ["images/cable-preacher-curl/0.jpg", "images/cable-preacher-curl/1.jpg"],
+      "es": {
+        "name": "Curl predicador en polea",
+        "equipment": ["polea", "banco predicador", "barra recta"],
+        "steps": [
+          "Pon un banco predicador delante de una polea baja y sujeta la barra con los brazos apoyados en el cojín.",
+          "Sube la barra hacia la barbilla.",
+          "Baja despacio hasta casi estirar los brazos."
+        ],
+        "cues": [
+          "Los brazos no se separan del cojín.",
+          "Controla abajo."
+        ],
+        "mistakes": [
+          "Levantar los codos del cojín.",
+          "Dejarla caer abajo."
+        ]
+      }
+    },
+    {
+      "id": "cable-upright-row",
+      "name": "Cable Upright Row",
+      "equipment": ["cable stack", "straight bar or rope"],
+      "logType": "weight",
+      "pattern": "lateral_raise",
+      "loadUnit": "pin",
+      "primary": ["side_delts"],
+      "secondary": ["traps"],
+      "steps": [
+        "Hold a bar or rope on a low pulley in front of your thighs, hands a bit wider than shoulders.",
+        "Pull your elbows up and out until your hands reach chest height.",
+        "Lower slowly."
+      ],
+      "cues": [
+        "Elbows lead, higher than the hands.",
+        "Stop at chest height."
+      ],
+      "mistakes": [
+        "A narrow grip that pinches the shoulders.",
+        "Pulling up to the chin."
+      ],
+      "alternatives": ["cable-lateral-raise", "db-lateral-raise", "db-shrug"],
+      "images": ["images/cable-upright-row/0.jpg", "images/cable-upright-row/1.jpg"],
+      "es": {
+        "name": "Remo al mentón en polea",
+        "equipment": ["polea", "barra recta o cuerda"],
+        "steps": [
+          "Sujeta una barra o una cuerda en una polea baja delante de los muslos, con las manos algo más abiertas que los hombros.",
+          "Sube los codos hacia arriba y hacia fuera hasta que las manos lleguen al pecho.",
+          "Baja despacio."
+        ],
+        "cues": [
+          "Los codos mandan, por encima de las manos.",
+          "Para a la altura del pecho."
+        ],
+        "mistakes": [
+          "Un agarre estrecho que pinza los hombros.",
+          "Subir hasta la barbilla."
+        ]
+      }
+    },
+    {
+      "id": "bodyweight-squat",
+      "name": "Bodyweight Squat",
+      "equipment": ["bodyweight"],
+      "logType": "bodyweight",
+      "pattern": "squat",
+      "incrementGroup": "dumbbell",
+      "primary": ["quads", "glutes"],
+      "secondary": ["adductors"],
+      "steps": [
+        "Stand with feet shoulder-width apart, hands in front or behind your head.",
+        "Sit down and back as low as you can with a flat back.",
+        "Stand up through your whole foot."
+      ],
+      "cues": [
+        "Knees follow your toes.",
+        "Slow down for 3 seconds to make it harder."
+      ],
+      "mistakes": [
+        "Heels lifting.",
+        "Knees caving in."
+      ],
+      "alternatives": ["goblet-squat", "band-squat", "jump-squat"],
+      "images": ["images/bodyweight-squat/0.jpg", "images/bodyweight-squat/1.jpg"],
+      "es": {
+        "name": "Sentadilla sin peso",
+        "equipment": ["peso corporal"],
+        "steps": [
+          "De pie con los pies a la anchura de los hombros, manos delante o detrás de la cabeza.",
+          "Baja sentándote atrás todo lo que puedas con la espalda recta.",
+          "Sube empujando con todo el pie."
+        ],
+        "cues": [
+          "Rodillas en la línea de los pies.",
+          "Baja en 3 segundos para que cueste más."
+        ],
+        "mistakes": [
+          "Levantar los talones.",
+          "Meter las rodillas hacia dentro."
+        ]
+      }
+    },
+    {
+      "id": "incline-push-up",
+      "name": "Incline Push-Up",
+      "equipment": ["table, counter or wall"],
+      "logType": "bodyweight",
+      "pattern": "horizontal_push",
+      "incrementGroup": "upper",
+      "primary": ["chest"],
+      "secondary": ["front_delts", "triceps"],
+      "steps": [
+        "Put your hands on a sturdy table or counter, a bit wider than your shoulders, and walk your feet back.",
+        "Lower your chest to the edge in a straight line.",
+        "Push back up."
+      ],
+      "cues": [
+        "The higher the hands, the easier.",
+        "Body in one line."
+      ],
+      "mistakes": [
+        "Hips sagging.",
+        "Elbows flared straight out."
+      ],
+      "alternatives": ["push-up", "band-chest-press"],
+      "images": ["images/incline-push-up/0.jpg", "images/incline-push-up/1.jpg"],
+      "es": {
+        "name": "Flexiones inclinadas",
+        "equipment": ["mesa, encimera o pared"],
+        "steps": [
+          "Apoya las manos en una mesa o encimera firme, algo más abiertas que los hombros, y lleva los pies atrás.",
+          "Baja el pecho hasta el borde en línea recta.",
+          "Empuja para subir."
+        ],
+        "cues": [
+          "Cuanto más altas las manos, más fácil.",
+          "El cuerpo en línea recta."
+        ],
+        "mistakes": [
+          "Dejar caer la cadera.",
+          "Abrir los codos hacia los lados."
+        ]
+      }
+    },
+    {
+      "id": "decline-push-up",
+      "name": "Decline Push-Up",
+      "equipment": ["chair, sofa or bed"],
+      "logType": "bodyweight",
+      "pattern": "horizontal_push",
+      "incrementGroup": "upper",
+      "primary": ["chest", "front_delts"],
+      "secondary": ["triceps"],
+      "steps": [
+        "Put your feet up on a chair, sofa or bed and your hands on the floor, a bit wider than your shoulders.",
+        "Lower your chest to the floor with your body in a straight line.",
+        "Push back up."
+      ],
+      "cues": [
+        "Squeeze your glutes.",
+        "The higher the feet, the harder."
+      ],
+      "mistakes": [
+        "Hips piking up.",
+        "Head dropping first."
+      ],
+      "alternatives": ["push-up", "incline-db-press"],
+      "images": ["images/decline-push-up/0.jpg", "images/decline-push-up/1.jpg"],
+      "es": {
+        "name": "Flexiones declinadas",
+        "equipment": ["silla, sofá o cama"],
+        "steps": [
+          "Pon los pies en una silla, sofá o cama y las manos en el suelo, algo más abiertas que los hombros.",
+          "Baja el pecho hasta el suelo con el cuerpo en línea recta.",
+          "Empuja para subir."
+        ],
+        "cues": [
+          "Aprieta los glúteos.",
+          "Cuanto más altos los pies, más difícil."
+        ],
+        "mistakes": [
+          "Subir la cadera.",
+          "Bajar la cabeza primero."
+        ]
+      }
+    },
+    {
+      "id": "close-grip-push-up",
+      "name": "Close-Grip Push-Up",
+      "equipment": ["bodyweight"],
+      "logType": "bodyweight",
+      "pattern": "horizontal_push",
+      "incrementGroup": "upper",
+      "primary": ["triceps", "chest"],
+      "secondary": ["front_delts"],
+      "steps": [
+        "Start in a push-up position with your hands under your shoulders or a little closer.",
+        "Lower with your elbows brushing your sides.",
+        "Push back up to straight arms."
+      ],
+      "cues": [
+        "Elbows back, not out.",
+        "Body in one line."
+      ],
+      "mistakes": [
+        "Hands so close the wrists hurt.",
+        "Hips sagging."
+      ],
+      "alternatives": ["push-up", "close-grip-bench-press", "bench-dip"],
+      "images": ["images/close-grip-push-up/0.jpg", "images/close-grip-push-up/1.jpg"],
+      "es": {
+        "name": "Flexiones cerradas",
+        "equipment": ["peso corporal"],
+        "steps": [
+          "Empieza en posición de flexión con las manos bajo los hombros o algo más juntas.",
+          "Baja rozando los costados con los codos.",
+          "Empuja hasta estirar los brazos."
+        ],
+        "cues": [
+          "Codos hacia atrás, no hacia fuera.",
+          "El cuerpo en línea recta."
+        ],
+        "mistakes": [
+          "Juntar tanto las manos que duelan las muñecas.",
+          "Dejar caer la cadera."
+        ]
+      }
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "name": "Single-Leg Glute Bridge",
+      "equipment": ["mat"],
+      "logType": "bodyweight",
+      "pattern": "hip_extension",
+      "incrementGroup": "dumbbell",
+      "perSide": true,
+      "primary": ["glutes"],
+      "secondary": ["hamstrings"],
+      "steps": [
+        "Lie on your back, one knee bent with the foot flat, the other leg straight in the air.",
+        "Push through the heel to lift your hips until your body is straight from knee to shoulder.",
+        "Lower slowly."
+      ],
+      "cues": [
+        "Hips level.",
+        "Pause at the top."
+      ],
+      "mistakes": [
+        "Hips tilting to one side.",
+        "Pushing through the toes."
+      ],
+      "alternatives": ["glute-bridge", "barbell-hip-thrust", "band-glute-bridge"],
+      "images": ["images/single-leg-glute-bridge/0.jpg", "images/single-leg-glute-bridge/1.jpg"],
+      "es": {
+        "name": "Puente de glúteos a una pierna",
+        "equipment": ["esterilla"],
+        "steps": [
+          "Túmbate boca arriba con una rodilla flexionada y el pie apoyado, y la otra pierna estirada hacia arriba.",
+          "Empuja con el talón para subir la cadera hasta que el cuerpo quede recto de la rodilla al hombro.",
+          "Baja despacio."
+        ],
+        "cues": [
+          "Cadera nivelada.",
+          "Pausa arriba."
+        ],
+        "mistakes": [
+          "Inclinar la cadera hacia un lado.",
+          "Empujar con la punta del pie."
+        ]
+      }
+    },
+    {
+      "id": "superman",
+      "name": "Superman Hold",
+      "equipment": ["mat"],
+      "logType": "time",
+      "pattern": "core_stability",
+      "primary": ["lower_back"],
+      "secondary": ["glutes", "upper_back"],
+      "steps": [
+        "Lie face down with your arms straight out in front.",
+        "Lift your arms, chest and legs a few centimetres off the floor.",
+        "Hold, breathing normally, then lower."
+      ],
+      "cues": [
+        "Look at the floor.",
+        "Squeeze your glutes."
+      ],
+      "mistakes": [
+        "Cranking the neck back.",
+        "Lifting too high."
+      ],
+      "alternatives": ["back-extension", "ball-back-extension", "plank"],
+      "images": ["images/superman/0.jpg", "images/superman/1.jpg"],
+      "es": {
+        "name": "Superman",
+        "equipment": ["esterilla"],
+        "steps": [
+          "Túmbate boca abajo con los brazos estirados por delante.",
+          "Levanta brazos, pecho y piernas unos centímetros del suelo.",
+          "Aguanta respirando con normalidad y baja."
+        ],
+        "cues": [
+          "Mira al suelo.",
+          "Aprieta los glúteos."
+        ],
+        "mistakes": [
+          "Echar el cuello hacia atrás.",
+          "Subir demasiado."
+        ]
+      }
+    },
+    {
+      "id": "burpee",
+      "name": "Burpee",
+      "equipment": ["bodyweight"],
+      "logType": "bodyweight",
+      "pattern": "conditioning",
+      "incrementGroup": "dumbbell",
+      "primary": ["quads", "chest"],
+      "secondary": ["glutes", "front_delts", "abs"],
+      "steps": [
+        "From standing, squat and put your hands on the floor.",
+        "Jump your feet back to a plank (add a push-up if you like), then jump them back to your hands.",
+        "Jump up with your arms overhead and land softly."
+      ],
+      "cues": [
+        "Steady pace beats sloppy speed.",
+        "Land softly."
+      ],
+      "mistakes": [
+        "Hips sagging in the plank.",
+        "Landing stiff-legged."
+      ],
+      "alternatives": ["mountain-climber", "jump-squat", "jumping-jack"],
+      "es": {
+        "name": "Burpee",
+        "equipment": ["peso corporal"],
+        "steps": [
+          "De pie, agáchate y apoya las manos en el suelo.",
+          "Salta con los pies atrás hasta la plancha (añade una flexión si quieres) y vuelve a saltar hacia las manos.",
+          "Salta hacia arriba con los brazos por encima de la cabeza y aterriza suave."
+        ],
+        "cues": [
+          "Mejor un ritmo constante que rápido y descuidado.",
+          "Aterriza suave."
+        ],
+        "mistakes": [
+          "Dejar caer la cadera en la plancha.",
+          "Aterrizar con las piernas rígidas."
+        ]
+      }
+    },
+    {
+      "id": "jumping-jack",
+      "name": "Jumping Jacks",
+      "equipment": ["bodyweight"],
+      "logType": "time",
+      "pattern": "conditioning",
+      "primary": ["calves"],
+      "secondary": ["quads", "side_delts"],
+      "steps": [
+        "Stand with feet together and arms by your sides.",
+        "Jump your feet out wide while your arms go up overhead.",
+        "Jump back to the start and keep a steady rhythm for the time."
+      ],
+      "cues": [
+        "Land on the balls of your feet.",
+        "Breathe steadily."
+      ],
+      "mistakes": [
+        "Landing flat-footed and heavy.",
+        "Arms only halfway up."
+      ],
+      "alternatives": ["mountain-climber", "burpee", "battle-rope-waves"],
+      "es": {
+        "name": "Saltos de tijera",
+        "equipment": ["peso corporal"],
+        "steps": [
+          "De pie con los pies juntos y los brazos a los lados.",
+          "Salta abriendo las piernas mientras subes los brazos por encima de la cabeza.",
+          "Vuelve a saltar a la posición inicial y mantén un ritmo constante durante el tiempo."
+        ],
+        "cues": [
+          "Aterriza con la parte delantera del pie.",
+          "Respira de forma constante."
+        ],
+        "mistakes": [
+          "Aterrizar con todo el pie y de golpe.",
+          "Subir los brazos solo a medias."
+        ]
+      }
+    },
+    {
+      "id": "jump-squat",
+      "name": "Jump Squat",
+      "equipment": ["bodyweight"],
+      "logType": "bodyweight",
+      "pattern": "jump",
+      "incrementGroup": "dumbbell",
+      "primary": ["quads", "glutes"],
+      "secondary": ["calves"],
+      "steps": [
+        "Stand with feet shoulder-width apart.",
+        "Squat down, then jump as high as you can.",
+        "Land softly back into the next squat."
+      ],
+      "cues": [
+        "Swing your arms to jump higher.",
+        "Quiet landings."
+      ],
+      "mistakes": [
+        "Knees caving in on landing.",
+        "Going for reps over height."
+      ],
+      "alternatives": ["box-jump", "bodyweight-squat", "burpee"],
+      "images": ["images/jump-squat/0.jpg", "images/jump-squat/1.jpg"],
+      "es": {
+        "name": "Sentadilla con salto",
+        "equipment": ["peso corporal"],
+        "steps": [
+          "De pie con los pies a la anchura de los hombros.",
+          "Baja en sentadilla y salta lo más alto que puedas.",
+          "Aterriza suave directamente en la siguiente sentadilla."
+        ],
+        "cues": [
+          "Usa los brazos para saltar más.",
+          "Aterrizajes silenciosos."
+        ],
+        "mistakes": [
+          "Meter las rodillas al aterrizar.",
+          "Buscar repeticiones en vez de altura."
+        ]
+      }
+    },
+    {
+      "id": "crunch",
+      "name": "Crunch",
+      "equipment": ["mat"],
+      "logType": "bodyweight",
+      "pattern": "core_flexion",
+      "incrementGroup": "dumbbell",
+      "primary": ["abs"],
+      "steps": [
+        "Lie on your back, knees bent, fingertips lightly behind your ears.",
+        "Curl your shoulders off the floor, bringing your ribs toward your hips.",
+        "Lower slowly."
+      ],
+      "cues": [
+        "Short range, full squeeze.",
+        "Breathe out on the way up."
+      ],
+      "mistakes": [
+        "Pulling on your neck.",
+        "Sitting all the way up with the hip flexors."
+      ],
+      "alternatives": ["cable-crunch", "reverse-crunch", "bicycle-crunch"],
+      "images": ["images/crunch/0.jpg", "images/crunch/1.jpg"],
+      "es": {
+        "name": "Crunch abdominal",
+        "equipment": ["esterilla"],
+        "steps": [
+          "Túmbate boca arriba con las rodillas flexionadas y las yemas de los dedos detrás de las orejas.",
+          "Despega los hombros del suelo, acercando las costillas a la cadera.",
+          "Baja despacio."
+        ],
+        "cues": [
+          "Poco recorrido, apretando bien.",
+          "Suelta el aire al subir."
+        ],
+        "mistakes": [
+          "Tirar del cuello.",
+          "Subir del todo tirando de la cadera."
+        ]
+      }
+    },
+    {
+      "id": "lying-leg-raise",
+      "name": "Lying Leg Raise",
+      "equipment": ["mat or bench"],
+      "logType": "bodyweight",
+      "pattern": "core_flexion",
+      "incrementGroup": "dumbbell",
+      "primary": ["abs"],
+      "steps": [
+        "Lie on your back with your legs straight, hands under your hips or holding the bench behind your head.",
+        "Raise your legs until they point at the ceiling.",
+        "Lower slowly, stopping before your lower back lifts off."
+      ],
+      "cues": [
+        "Lower back pressed down.",
+        "Bend the knees to make it easier."
+      ],
+      "mistakes": [
+        "Dropping the legs fast.",
+        "Arching the back at the bottom."
+      ],
+      "alternatives": ["hanging-leg-raise", "reverse-crunch", "dead-bug"],
+      "images": ["images/lying-leg-raise/0.jpg", "images/lying-leg-raise/1.jpg"],
+      "es": {
+        "name": "Elevación de piernas tumbado",
+        "equipment": ["esterilla o banco"],
+        "steps": [
+          "Túmbate boca arriba con las piernas estiradas y las manos bajo la cadera o agarrando el banco detrás de la cabeza.",
+          "Sube las piernas hasta que apunten al techo.",
+          "Baja despacio, parando antes de que se despegue la zona lumbar."
+        ],
+        "cues": [
+          "Zona lumbar pegada.",
+          "Dobla las rodillas para que sea más fácil."
+        ],
+        "mistakes": [
+          "Dejar caer las piernas.",
+          "Arquear la espalda abajo."
+        ]
+      }
+    },
+    {
+      "id": "nordic-curl",
+      "name": "Nordic Hamstring Curl",
+      "equipment": ["mat", "somewhere to hook your feet (or a partner)"],
+      "logType": "bodyweight",
+      "pattern": "leg_curl",
+      "incrementGroup": "dumbbell",
+      "primary": ["hamstrings"],
+      "secondary": ["glutes"],
+      "steps": [
+        "Kneel on a mat with your ankles held down by a partner or hooked under something heavy.",
+        "Keeping your body straight from knees to head, lower forward as slowly as you can.",
+        "Catch yourself with your hands, then push back up and pull with your hamstrings."
+      ],
+      "cues": [
+        "Hips stay straight: no bending at the waist.",
+        "Slow lowering is the exercise."
+      ],
+      "mistakes": [
+        "Bending at the hips to make it easier.",
+        "Dropping fast."
+      ],
+      "alternatives": ["machine-leg-curl", "stability-ball-leg-curl"],
+      "images": ["images/nordic-curl/0.jpg", "images/nordic-curl/1.jpg"],
+      "es": {
+        "name": "Curl nórdico",
+        "equipment": ["esterilla", "un sitio donde enganchar los pies (o un compañero)"],
+        "steps": [
+          "De rodillas sobre una esterilla, con los tobillos sujetos por un compañero o enganchados bajo algo pesado.",
+          "Con el cuerpo recto de las rodillas a la cabeza, baja hacia delante lo más despacio que puedas.",
+          "Para con las manos, empuja para subir y tira con los isquios."
+        ],
+        "cues": [
+          "Cadera estirada: no te dobles por la cintura.",
+          "Bajar despacio es el ejercicio."
+        ],
+        "mistakes": [
+          "Doblarse por la cadera para que cueste menos.",
+          "Dejarse caer."
+        ]
+      }
+    },
+    {
+      "id": "flutter-kicks",
+      "name": "Flutter Kicks",
+      "equipment": ["mat"],
+      "logType": "time",
+      "pattern": "core_flexion",
+      "primary": ["abs"],
+      "steps": [
+        "Lie on your back, hands under your hips, legs straight and a little off the floor.",
+        "Kick your legs up and down in small, quick movements.",
+        "Keep going for the time."
+      ],
+      "cues": [
+        "Lower back pressed down.",
+        "Small kicks."
+      ],
+      "mistakes": [
+        "Back arching off the floor.",
+        "Holding your breath."
+      ],
+      "alternatives": ["dead-bug", "lying-leg-raise", "plank"],
+      "images": ["images/flutter-kicks/0.jpg", "images/flutter-kicks/1.jpg"],
+      "es": {
+        "name": "Patadas de tijera",
+        "equipment": ["esterilla"],
+        "steps": [
+          "Túmbate boca arriba con las manos bajo la cadera y las piernas estiradas, un poco despegadas del suelo.",
+          "Mueve las piernas arriba y abajo con movimientos cortos y rápidos.",
+          "Sigue durante el tiempo."
+        ],
+        "cues": [
+          "Zona lumbar pegada.",
+          "Patadas cortas."
+        ],
+        "mistakes": [
+          "Arquear la espalda.",
+          "Aguantar la respiración."
         ]
       }
     }

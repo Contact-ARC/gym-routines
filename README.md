@@ -125,11 +125,14 @@ Add an `es` block wherever there's text. Anything without one shows in English.
 | Field | Notes |
 |---|---|
 | `logType` | `weight`, `bodyweight` (load = added weight), or `time` |
-| `equipment` | free text; the app recognises barbell, rack, bench, dumbbell, EZ bar, cable, Smith, leg press, leg curl, pull-up bar and box for the "Your gym" filter |
+| `equipment` | free text; the app recognises barbell, rack, bench, dumbbell, EZ bar, cable, Smith, leg press, leg curl, pull-up bar, box and resistance band ("resistance band", "mini band") for each gym's equipment filter; at-home items like "table, counter or wall" need nothing |
 | `loadUnit` | omit for normal weights; `"pin"` for machine/cable stacks numbered by position |
 | `incrementGroup` | `upper`, `lower` or `dumbbell` — which weight jump the user has set for it |
 | `perSide` | unilateral; reps are logged per side |
 | `loadable` | timed exercise that also takes a weight (carries) |
+| `bodyweightOk` | weighted exercise you can also do without weight (lunges, split squats): 0 is logged as a bodyweight set |
+| `resistance` | a setting instead of (or as well as) a weight: `{ "kind": "level" }` bikes, `"damper"` rowers/SkiErg, `"band"` resistance bands (reps and which band, 1 = lightest, `max` 5 by default; `"assist": true` when the band helps, like band-assisted pull-ups) |
+| `timeUnit` | `"min"` for timed exercises planned and logged in minutes (bikes, SkiErg) |
 | `primary` / `secondary` | muscles (see `schema/exercises.schema.json` for the list) |
 | `setup`, `steps`, `cues`, `mistakes` | text shown on the exercise screen |
 | `images` | up to 4 photos, e.g. `["images/goblet-squat/0.jpg"]` (start and end position) |
